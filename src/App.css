@@ -81,8 +81,11 @@ body {
   align-items: center;
   text-align: center;
   padding: 80px 20px;
-  background:
-    radial-gradient(circle at 50% 40%, #f0e8ff 0%, transparent 70%), #ffffff00;
+   background:
+    radial-gradient(circle at 50% 40%, #f0e8ff8c 0%, transparent 85%), #ffffff18;
+    background-position: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .eyebrow {
@@ -99,6 +102,7 @@ body {
   font-weight: 800;
   letter-spacing: -3px;
   max-width: 900px;
+  color: #000;
 }
 
 .hero-description {
