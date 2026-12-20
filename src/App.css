@@ -1,0 +1,241 @@
+/* General page styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #171323;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    url("../public/images/background.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.website {
+  min-height: 100vh;
+}
+
+/* Navigation bar */
+.navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 8%;
+  /* border-bottom: 1px solid #eeeaf5; */
+}
+
+.logo {
+  color: #7138d8;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar nav a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+  color: #514b60;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+  color: #7138d8;
+}
+
+.join-button {
+  background: #7138d8;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Hero section */
+.hero {
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    radial-gradient(circle at 50% 40%, #f0e8ff 0%, transparent 70%), #ffffff00;
+}
+
+.eyebrow {
+  color: #7138d8;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -3px;
+  max-width: 900px;
+}
+
+.hero-description {
+  max-width: 620px;
+  margin-top: 25px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.1px;
+  color: #7d6b6b;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 10px 35px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: #7138d8;
+  color: white;
+}
+
+.secondary-button {
+  border: 1px solid #d9ccef;
+  color: #7138d8;
+  background: white;
+}
+
+/* Mobile responsiveness */
+
+/* Hamburger menu button */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #7138d8;
+  font-size: 29px;
+  cursor: pointer;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 740px) {
+  .navbar {
+    position: relative;
+    z-index: 100;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .navbar .join-button {
+    display: inline-flex;
+    margin-left: 12px;
+    padding: 10px 16px;
+    font-size: 13px;
+    display: none;
+  }
+
+  /* Sliding overlay menu */
+  .navbar nav.nav-links {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 5%;
+    right: 5%;
+    width: 90%;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    background: #ffffff;
+    border: 1px solid #eeeaf5;
+    border-radius: 14px;
+    padding: 10px;
+
+    box-shadow: 0 15px 40px rgba(40, 20, 80, 0.12);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-12px);
+
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      visibility 0.3s ease;
+  }
+
+  .navbar nav.nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .navbar nav a {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .navbar nav a:hover {
+    background: #f5f0ff;
+  }
+
+  .hero {
+    min-height: 580px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+}
