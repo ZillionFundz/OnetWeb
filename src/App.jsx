@@ -11,7 +11,10 @@ function App() {
   return (
     <div className="website">
       <header className="navbar">
-        <h2 className="logo">ONET</h2>
+        <div className="logo-box">
+          <img className="logo-img" src="/images/onet-cean-logo.png" />
+          <h2 className="logo">ONET</h2>
+        </div>
 
         <button
           className="menu-toggle"
@@ -48,7 +51,10 @@ function App() {
           </a>
         </nav>
 
-        <a href="https://chat.whatsapp.com/EjaMN8Rx5b661fkTzcSrDu" className="join-button">
+        <a
+          href="https://chat.whatsapp.com/EjaMN8Rx5b661fkTzcSrDu"
+          className="join-button"
+        >
           Join ONET
           {/* <ArrowUpRight size={16} /> */}
         </a>
@@ -59,9 +65,9 @@ function App() {
           <p className="eyebrow">BUILD • CONNECT • EMPOWER</p>
 
           <h1>
-            Building the Future,
+            Building the Future
             <br />
-            Empowering Communities!
+            to Empower Communities through Technologies!
           </h1>
 
           <p className="hero-description">

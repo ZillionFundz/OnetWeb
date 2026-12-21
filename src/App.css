@@ -33,11 +33,24 @@ body {
   /* border-bottom: 1px solid #eeeaf5; */
 }
 
+.logo-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.logo-img {
+  width: 30px;
+  height: 30px;
+  box-shadow: 0 0 15px rgba(128, 80, 255, 0.3);
+}
+
 .logo {
   color: #7138d8;
   font-size: 30px;
   font-weight: 800;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
+  margin-bottom: 0px;
 }
 
 .navbar nav {
@@ -65,8 +78,9 @@ body {
   background: #7138d8;
   color: white;
   border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
+  padding: 10px 12px;
+  border-radius: 15px;
+  /* font-size: clamp(14px, 2vw, 100px); */
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
@@ -80,12 +94,12 @@ body {
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 80px 20px;
-   background:
+  padding: 25px 20px;
+  background:
     radial-gradient(circle at 50% 40%, #f0e8ff8c 0%, transparent 85%), #ffffff18;
-    background-position: fixed;
-    background-size: cover;
-    background-repeat: no-repeat;
+  background-position: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .eyebrow {
@@ -93,11 +107,11 @@ body {
   font-size: 16px;
   font-weight: 800;
   letter-spacing: 3px;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .hero h1 {
-  font-size: clamp(42px, 7vw, 76px);
+  font-size: clamp(40px, 7vw, 76px);
   line-height: 1.12;
   font-weight: 800;
   letter-spacing: -3px;
@@ -106,8 +120,8 @@ body {
 }
 
 .hero-description {
-  max-width: 620px;
-  margin-top: 25px;
+  max-width: 550px;
+  margin-top: 20px;
 
   font-family: "DM Sans", sans-serif;
   font-size: 17px;
@@ -120,7 +134,7 @@ body {
 .hero-buttons {
   display: flex;
   gap: 16px;
-  margin-top: 35px;
+  margin-top: 30px;
   flex-wrap: wrap;
   justify-content: center;
 }
